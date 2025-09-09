@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Suha Malik - University Portfolio</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f8f9f7;
+      color: #2a2a2a;
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.4s, color 0.4s;
+    }
+
+    header {
+      background-color: #f4c2c2;
+      color: #2a2a2a;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid white;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+      margin-bottom: 20px;
+    }
+
+    section {
+      max-width: 900px;
+      background: white;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.07);
+      transition: background-color 0.3s, color 0.3s;
+    }
+
+    h1, h2 {
+      color: #2a513d;
+    }
+
+    p, ul, li {
+      font-size: 16px;
+      line-height: 1.75;
+    }
+
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #666;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #f4c2c2;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #e5a8a8;
+    }
+
+    /* Dark Mode */
+    .dark-mode {
+      background-color: #1e1e1e;
+      color: white;
+    }
+
+    .dark-mode header {
+      background-color: #333;
+      color: white;
+    }
+
+    .dark-mode section {
+      background-color: #2a2a2a;
+      color: white;
+    }
+
+    .dark-mode h1, .dark-mode h2, .dark-mode p, .dark-mode li, .dark-mode a {
+      color: white;
+    }
+
+    .dark-mode .btn {
+      background-color: #444;
+      color: white;
+    }
+
+    .dark-mode .btn:hover {
+      background-color: #666;
+    }
+
+    .toggle-mode-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 8px 12px;
+      background-color: white;
+      color: #2a2a2a;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .dark-mode .toggle-mode-btn {
+      background-color: #444;
+      color: white;
+      border: 1px solid #999;
+    }
+
+    .arrow-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <button class="toggle-mode-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    <img src="tulip.jpg" alt="Suha Malik Photo" class="profile-photo" />
+    <h1>Suha Malik</h1>
+    <p>Age: 15 | Year 11 Student at Chindamanee School</p>
+    <h2>Aspiring Medical Student</h2>
+  
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>
+      My name is Suha Malik, a dedicated and curious Year 11 student at Chindamanee School. I’ve always been deeply drawn to science and understanding how the world — and more importantly, the human body — functions. 
+    </p>
+    <p>
+      From a young age, I’ve been captivated by how doctors make life-changing decisions every day. This fascination grew stronger through academic study, and watching others be a doctor.
+    </p>
+  </section>
+
+  <section>
+    <h2>Academic Background</h2>
+    <p>
+      At Chindamanee School, I focus on my science and math courses, particularly excelling in Biology and Chemistry.
+    </p>
+    <p>
+      I’ve also participated in school science fairs, collaborative lab experiments, and joined academic competitions to push my learning beyond the classroom.
+    </p>
+  </section>
+
+  <section>
+    <h2>Medical Exposure & Volunteering</h2>
+    <p>
+      I have yet to volunteer at local community centers where I would like to assist in health awareness campaigns. 
+    </p>
+    <p>
+      I haven't shadowed healthcare professionals yet but through videos I learned about patient care ethics, and developed an understanding of what it takes to be both a knowledgeable and compassionate doctor.
+    </p>
+  </section>
+
+  <section>
+    <h2>Why I Want to Study Medicine</h2>
+    <p>
+      Medicine is more than a profession — it’s a responsibility and a lifelong journey of learning. I want to study at Cambridge University because it fosters analytical thinking, rigorous scientific research, and medical innovation.
+    </p>
+    <p>
+      The challenge of solving real-world health problems through science and service is something I find deeply motivating.
+    </p>
+  </section>
+
+  <section>
+    <h2>Skills & Interests</h2>
+    <ul>
+      <li>Strong academic foundation in science and english</li>
+      <li>Confident public speaker and communicator</li>
+      <li>Community volunteer with a focus on health awareness</li>
+      <li>Detail-oriented, organized, and highly motivated</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2 onclick="toggleMoreInfo()" style="cursor: pointer;">More About Me [+]</h2>
+    <div id="moreInfo" style="display: none;">
+      <p>
+        Outside of academics, I enjoy reading science fiction novels, building small chemistry experiments, and exploring anatomy.
+      </p>
+      <p>
+        I love writing. Writing has always been a meaningful outlet for reflection and growth in my journey toward a career in medicine. It allows me to process experiences, articulate complex thoughts with clarity, and connect with others through shared understanding. Whether documenting clinical learning or personal insights, writing strengthens my ability to communicate with empathy and precision.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Future Goals</h2>
+    <p>
+      I aim to gain admission to Cambridge’s Medicine program, where I can deepen my understanding of medicine and grow under the mentorship of world-class professionals.
+    </p>
+    <p>
+      Long-term, I hope to work in either neurology or global health, traveling to underserved areas and improving healthcare access for children and families who need it most.
+    </p>
+  </section>
+
+  <script>
+    function toggleMoreInfo() {
+      const moreInfo = document.getElementById('moreInfo');
+      const heading = moreInfo.previousElementSibling;
+
+      if (moreInfo.style.display === "none") {
+        moreInfo.style.display = "block";
+        heading.textContent = "More About Me [-]";
+      } else {
+        moreInfo.style.display = "none";
+        heading.textContent = "More About Me [+]";
+      }
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+   </script>
+<div class="arrow-nav">
+  <span></span> <!-- No left arrow on homepage -->
+  <a href="volunteer.html" class="arrow arrow-right">➡️</a>
+</div>
+
+</body>
+</html>
+
+
+  

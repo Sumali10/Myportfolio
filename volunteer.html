@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volunteering - Suha Malik</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f8f9f7;
+      color: #2a2a2a;
+      margin: 0;
+      padding: 0;
+      transition: background-color 0.4s, color 0.4s;
+    }
+
+    header {
+      background-color: #f4c2c2;
+      color: #2a2a2a;
+      padding: 40px 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .toggle-mode-btn {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      padding: 8px 12px;
+      background-color: white;
+      color: #2a2a2a;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    section {
+      max-width: 900px;
+      background: white;
+      margin: 40px auto;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.07);
+      min-height: 300px;
+    }
+
+    .arrow-nav {
+      display: flex;
+      justify-content: space-between;
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 30px;
+    }
+
+    .arrow {
+      font-size: 32px;
+      text-decoration: none;
+      color: #2a2a2a;
+      transition: transform 0.4s ease;
+    }
+
+    .arrow:hover {
+      transform: translateX(10px);
+    }
+
+    .arrow-left:hover {
+      transform: translateX(-10px);
+    }
+
+    .dark-mode {
+      background-color: #1e1e1e;
+      color: white;
+    }
+
+    .dark-mode section {
+      background-color: #2a2a2a;
+    }
+
+    .dark-mode .arrow,
+    .dark-mode header,
+    .dark-mode .toggle-mode-btn {
+      color: white;
+      background-color: #444;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <button class="toggle-mode-btn" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    <h1>Volunteering (Coming Soon)</h1>
+  </header>
+
+  <section>
+    <p>This page is currently blank — I’ll update it when I start volunteering.</p>
+  </section>
+
+  <div class="arrow-nav">
+    <a href="portfolio.html" class="arrow arrow-left">⬅️</a>
+    <a href="certificates.html" class="arrow arrow-right">➡️</a>
+  </div>
+
+  <script>
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+
+</body>
+</html>
